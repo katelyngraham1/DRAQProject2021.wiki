@@ -66,4 +66,4 @@ You will also see a small blue Trash icon which you can use to delete a meeting 
 ### Screen Logout
 Finally if you wish are finished then you can click the `Logout` menu option to logout, where you will be prompted to confirm that you want to logout.
 
-![Update Screen](docimages/logout.png "Update Screen")
+![LogIn](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/login.png)
