@@ -30,13 +30,12 @@ The front end application contains the following main screens.
 
 ### Screen Login
 If the user has an account then they can enter their email address and password here.
-![Login Screen](docimages/login.png "Login Screen")
 ![LogIn](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/login.png)
 
 ### Screen Register
 Alternatively if this is a new user, they can click the Register button on the login page and and create a new account for themselves.
 
-![Register Screen](docimages/register.png "Register Screen")
+![Register](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/register.png)
 
 ### Screen Today
 Once logged in the user is shown the `Today` screen which lists any appointments/ meetings that they have set up for today.
