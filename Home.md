@@ -39,7 +39,7 @@ Alternatively if this is a new user, they can click the Register button on the l
 
 ### Screen Today
 Once logged in the user is shown the `Today` screen which lists any appointments/ meetings that they have set up for today.
-![Today Screen](docimages/today.png "Today Screen")
+![Today](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/today.png)
 
 ### Screen Planner
 Across the top you will also see various menu options. If you click on the Planner menu option then it will show you the screen below which is a full view of the current week, day by day listing all meetings/ appointments.
