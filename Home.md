@@ -44,7 +44,7 @@ Once logged in the user is shown the `Today` screen which lists any appointments
 ### Screen Planner
 Across the top you will also see various menu options. If you click on the Planner menu option then it will show you the screen below which is a full view of the current week, day by day listing all meetings/ appointments.
 
-![Planner Screen](docimages/planner.png "Planner Screen")
+![Planner](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/planner.png)
 
 ### Screen Add
 Also across the top of the screen you will see the `Add` menu opton which you can use to add new meetings to your planner. When you select the Add menu option you will see the screen below where you can provide meeting details. This includes a Description, Date, Start Time and End Time.
