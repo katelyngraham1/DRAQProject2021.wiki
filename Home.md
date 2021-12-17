@@ -49,7 +49,7 @@ Across the top you will also see various menu options. If you click on the Plann
 ### Screen Add
 Also across the top of the screen you will see the `Add` menu opton which you can use to add new meetings to your planner. When you select the Add menu option you will see the screen below where you can provide meeting details. This includes a Description, Date, Start Time and End Time.
 
-![Add Screen](docimages/add.png "Add Screen")
+![Add](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/add.png)
 
 The logic associated with this screen also validates the data that is entered to make sure that all fields are filled out correctly, and if not then a suitable error message is displayed.
 
