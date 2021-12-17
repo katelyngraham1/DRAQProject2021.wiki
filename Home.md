@@ -53,7 +53,7 @@ Also across the top of the screen you will see the `Add` menu opton which you ca
 
 The logic associated with this screen also validates the data that is entered to make sure that all fields are filled out correctly, and if not then a suitable error message is displayed.
 
-![Add Screen Seror](docimages/add-error.png "Add Screen Error")
+![Add Error](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/add-error.png)
 
 
 ### Screen Update
