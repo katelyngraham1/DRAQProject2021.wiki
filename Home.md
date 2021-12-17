@@ -59,7 +59,7 @@ The logic associated with this screen also validates the data that is entered to
 ### Screen Update
 You should notice that for each existing Meeting on the Planner or Today screen there is a small blue Pencil icon button. If you click this button them you can update the contents of that specific meeting (See example screen below). 
 
-![Update Screen](docimages/update.png "Update Screen")
+![Update](https://github.com/katelyngraham1/DRAQProject2021/blob/main/docimages/update.png)
 
 You will also see a small blue Trash icon which you can use to delete a meeting from your planner.
 
