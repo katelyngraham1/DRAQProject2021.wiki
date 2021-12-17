@@ -15,8 +15,8 @@ To install the application run the command `npm install` from the project root f
 ## Back End
 This server provides a REST API to the Front End Application with the following main pieces of functionality:
 
-- *Login*: Access to the Planner application requires users to provide a valid email and associated password 
-- *Registration*: new users can register and sign up to use the system by providing their Name, EMail address and password.
+- *Login*: Access to the Planner application requires users to provide a valid email and associated password (Extra Feature)
+- *Registration*: new users can register and sign up to use the system by providing their Name, EMail address and password. (Extra Feature)
 - *Meetings*: Once logged in a person can add new meetings/ appointments,  edit existing ones, and delete/ remove them using the Front End. The server provides a set of API operations to support this.
 
 The *Back End Server* uses Express to implement the API calls, and it uses MongoDB to store the user and meetings data.
